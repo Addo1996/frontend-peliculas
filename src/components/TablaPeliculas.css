@@ -1,0 +1,172 @@
+/* Contenedor principal */
+.tabla-peliculas {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+.tabla-peliculas h2 {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Tabla */
+.tabla-peliculas table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Encabezado */
+.tabla-peliculas th {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Celdas */
+.tabla-peliculas td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+}
+
+/* Filas alternadas */
+.tabla-peliculas tbody tr:nth-child(even) {
+    background-color: #f3f4f6;
+}
+
+/* Efecto al pasar el mouse */
+.tabla-peliculas tbody tr:hover {
+    background-color: #dbeafe;
+    transition: 0.3s;
+}
+
+/* Última fila sin borde */
+.tabla-peliculas tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Contenedor de la barra */
+.barra {
+    width: 120px;
+    height: 18px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* Barra de progreso */
+.progreso {
+    height: 100%;
+    transition: width 0.5s ease;
+}
+
+/* Menor al 50% */
+.rojo {
+    background-color: #f30707;
+}
+
+/* Mayor o igual al 50% */
+.verde {
+    background-color: #43a047;
+}
+
+.acciones {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.acciones button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.boton-agregar {
+    background-color: #1976d2;
+    color: white;
+}
+
+.boton-agregar:hover {
+    background-color: #1259a7;
+}
+
+.boton-eliminar {
+    background-color: #e53935;
+    color: white;
+}
+
+.boton-eliminar:hover {
+    background-color: #b71c1c;
+}
+
+.formulario-pelicula {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.formulario-pelicula h2 {
+    text-align: center;
+}
+
+.formulario-pelicula input[type="text"],
+.formulario-pelicula input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+.formulario-pelicula label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.formulario-pelicula button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tabla-peliculas {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .tabla-peliculas h2 {
+        font-size: 22px;
+    }
+
+    .tabla-peliculas th,
+    .tabla-peliculas td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+
